@@ -99,6 +99,7 @@ Platforms to showcase and gain visibility.
 - **[Makerpad](https://www.makerpad.co/)** – Community for no-code creators.
 - **[F6S](https://www.f6s.com/)** – Startup platform with investor connections.
 - **[AngelList](https://angel.co/)** – Find investors and promote your startup.
+- **[Emerged](https://www.emerged.app)** – Free directory of newly launched software, found on GitHub, Hacker News and Reddit, each with a short plain write-up.
 
 ## 🎯 Niche Communities
 
