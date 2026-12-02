@@ -119,6 +119,7 @@ Platforms for hardware makers and embedded developers.
 
 - **[Hackaday](https://hackaday.com/)** – Blog featuring hardware projects.
 - **[Hackaday.io](https://hackaday.io/)** – Open repository for embedded projects.
+- **[BotsTest](https://botstest.com/)** – [Submit robotics hardware and embedded projects](https://botstest.com/submit/) for a free Community listing subject to editorial review.
 
 ## 💬 Forums & Slack Groups
 
