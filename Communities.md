@@ -44,6 +44,7 @@ Best places to launch and gain traction.
 - **[Hacker News - Show HN](https://news.ycombinator.com/show)** – Share your project with the tech community.
 - **[Dev.to](https://dev.to/)** – Blog and showcase projects for developer exposure.
 - **[r/SideProject](https://www.reddit.com/r/SideProject/)** – Active subreddit for self-promotion.
+- **[Daily Shipped](https://dailyshipped.com/)** – Free daily paper of brand-new apps, with no paid queue.
 
 ## 🤝 Networking & Community Building
 
