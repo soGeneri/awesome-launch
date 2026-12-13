@@ -99,6 +99,7 @@ Platforms to showcase and gain visibility.
 - **[Makerpad](https://www.makerpad.co/)** – Community for no-code creators.
 - **[F6S](https://www.f6s.com/)** – Startup platform with investor connections.
 - **[AngelList](https://angel.co/)** – Find investors and promote your startup.
+- **[LaunchMori](https://launchmori.com/)** – A free launch directory where indie makers list startups and SaaS products to get votes, feedback and discovery.
 
 ## 🎯 Niche Communities
 
