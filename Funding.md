@@ -23,6 +23,7 @@ Platforms to connect with investors and venture capitalists.
 - **[AngelList](https://angel.co/)** – Find investors, raise funds, and hire talent.
 - **[Y Combinator](https://www.ycombinator.com/)** – Apply for YC’s accelerator program and get seed funding.
 - **[Techstars](https://www.techstars.com/)** – Global accelerator program with funding opportunities.
+- **[Creditable](https://creditable.vc/apply)** – Apply worldwide with an idea or demo. Selected builders can sign a 7% equity agreement for a funded $200/month AI plan, network access and help with eligible credits. No cash check.
 - **[Sequoia Capital](https://www.sequoiacap.com/)** – Leading VC firm investing in early-stage startups.
 
 ---
