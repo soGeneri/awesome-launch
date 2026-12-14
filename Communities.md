@@ -83,6 +83,7 @@ Sites that list startups for long-term visibility.
 - **[Capterra](https://www.capterra.com/)** – Review platform for software businesses.
 - **[GetApp](https://www.getapp.com/)** – Business software directory.
 - **[SaaSworthy](https://www.saasworthy.com/)** – SaaS comparison and reviews.
+- **[CodeTrendy](https://codetrendy.com/)** – Directory where builders list and discover new startups, dev tools and online products.
 
 ## 📈 Marketing & Growth Resources
 
