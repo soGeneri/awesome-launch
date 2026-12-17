@@ -35,6 +35,7 @@ Deep dives into how startups scaled and found success.
 - **[Growth.Design Case Studies](https://growth.design/case-studies/)** – UX and growth breakdowns of famous startups.
 - **[SaaS1000](https://www.saas1000.com/)** – Fastest-growing SaaS companies and their strategies.
 - **[Case Study Club](https://www.casestudy.club/)** – UX and business case studies from top companies.
+- **[Launch Gallery](https://launchgallery.video/)** – Hand-picked gallery of 600+ startup launch videos, with a short breakdown of each film.
 
 ---
 
