@@ -85,6 +85,8 @@ Tools to help determine site and app interactions.
 - [Plausible](https://plausible.io/) – Privacy-friendly, simple web analytics.  
 - [Mixpanel](https://mixpanel.com/) - Product analytics with a generous free startup plan.
 
+- [Complaint Radar](https://mytab0r.github.io/complaint-radar/) – Pain themes ranked from 2,155 one- and two-star App Store reviews (23 apps, 3 niches, 28 themes). Free HTML/PDF samples; full report $29.
+
 ## 📢 Marketing & SEO  
 
 Get your product out there to attain users!
