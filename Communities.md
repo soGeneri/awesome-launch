@@ -99,6 +99,7 @@ Platforms to showcase and gain visibility.
 - **[Makerpad](https://www.makerpad.co/)** – Community for no-code creators.
 - **[F6S](https://www.f6s.com/)** – Startup platform with investor connections.
 - **[AngelList](https://angel.co/)** – Find investors and promote your startup.
+- **[Cheotseon](https://cheotseon.com/en)** – Free online debut stage for AI-made apps, games, tools and writing: 824 works from 684 makers live; sponsorships and co-hosted contests: contact@cheotseon.com · https://cheotseon.com/sponsor.
 
 ## 🎯 Niche Communities
 
