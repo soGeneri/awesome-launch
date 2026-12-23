@@ -83,6 +83,7 @@ Sites that list startups for long-term visibility.
 - **[Capterra](https://www.capterra.com/)** – Review platform for software businesses.
 - **[GetApp](https://www.getapp.com/)** – Business software directory.
 - **[SaaSworthy](https://www.saasworthy.com/)** – SaaS comparison and reviews.
+- **[Fluye por la Web](https://fluyeporlaweb.com/)** – Spanish curated directory of free web utilities, open-source repos, and AI tools with free submissions.
 
 ## 📈 Marketing & Growth Resources
 
