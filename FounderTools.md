@@ -93,6 +93,7 @@ Get your product out there to attain users!
 - [Ahrefs](https://ahrefs.com/) – Powerful SEO and backlink analysis tool.  
 - [Semrush](https://www.semrush.com/) – All-in-one SEO, content, and PPC tool.  
 - [Mailchimp](https://mailchimp.com/) – Email marketing automation platform.  
+- [AffiliList](https://www.affililist.com/submit) – Curated directory of 1,000+ verified SaaS and tech affiliate programs to list and promote your partner program.  
 - [ConvertKit](https://convertkit.com/) – Email marketing for creators and startups.
 - [Social Proof Examples](https://socialproofexamples.com/) - Toolkit for building trust and credibility.
 - [Hunter.io](https://hunter.io/) - Find and verify professional email addresses for cold outreach.
