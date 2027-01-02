@@ -83,6 +83,7 @@ Sites that list startups for long-term visibility.
 - **[Capterra](https://www.capterra.com/)** – Review platform for software businesses.
 - **[GetApp](https://www.getapp.com/)** – Business software directory.
 - **[SaaSworthy](https://www.saasworthy.com/)** – SaaS comparison and reviews.
+- **[RankInPublic](https://rankinpublic.xyz/)** – Curated SaaS & AI product launch directory (DR 55) with a keyless submission API and remote MCP server.
 
 ## 📈 Marketing & Growth Resources
 
